@@ -9,7 +9,7 @@ import { LinkPreset } from "./types/config";
 
 export const siteConfig: SiteConfig = {
 	title: "煮饺子的锅",
-	subtitle: "把生活和技术慢慢煮熟",
+	subtitle: "承受生活的煎熬",
 	lang: "zh_CN", // Language code, e.g. 'en', 'zh_CN', 'ja', etc.
 	themeColor: {
 		hue: 24, // Default hue for the theme color, from 0 to 360. e.g. red: 0, teal: 200, cyan: 250, pink: 345
@@ -48,14 +48,14 @@ export const navBarConfig: NavBarConfig = {
 };
 
 export const profileConfig: ProfileConfig = {
-	avatar: "assets/images/demo-avatar.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
+	avatar: "assets/images/head.jpg", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 	name: "饺子",
-	bio: "外号饺子，在这口锅里记录技术、生活和一些正在冒热气的想法。",
+	bio: "在生活这口锅里记录技术、记忆和一些正在冒热气的想法。",
 	links: [
 		{
 			name: "GitHub",
 			icon: "fa6-brands:github",
-			url: "https://github.com/",
+			url: "https://github.com/dumplingslun",
 		},
 	],
 };
