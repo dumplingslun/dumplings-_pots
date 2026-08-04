@@ -3,8 +3,10 @@
 把写好的 Markdown 文章丢进这个文件夹，然后运行：
 
 ```sh
-pnpm publish
+pnpm run publish-posts
 ```
+
+（如果 pnpm 版本有问题，用 `npm run publish-posts`；或者直接双击项目根目录的 `publish.bat`，效果一样。）
 
 脚本会自动完成：
 
