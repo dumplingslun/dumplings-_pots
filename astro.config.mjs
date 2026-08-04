@@ -26,8 +26,8 @@ import { pluginCustomCopyButton } from "./src/plugins/expressive-code/custom-cop
 
 // https://astro.build/config
 export default defineConfig({
-	site: "https://dumplingslun.github.io/dumplings-_pots/",
-	base: "/dumplings-_pots/",
+	site: "https://dumplingslun.github.io/dumplings_pot/",
+	base: "/dumplings_pot/",
 	trailingSlash: "always",
 	integrations: [
 		tailwind({
